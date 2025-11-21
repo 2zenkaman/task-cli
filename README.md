@@ -2,7 +2,7 @@
 
 A simple CLI app for creating, updating and deleting tasks
 
-## Installation
+##  Usage
 
 1. Basic usage
 
